@@ -1,0 +1,10 @@
+{
+  "share_dark_background_by_class": {
+    "common_rust": 0.462,
+    "gray_leaf_spot": 0.0,
+    "healthy": 0.0,
+    "northern_leaf_blight": 0.0
+  },
+  "border_only_accuracy_5fold": 0.805,
+  "majority_class_accuracy": 0.309
+}
